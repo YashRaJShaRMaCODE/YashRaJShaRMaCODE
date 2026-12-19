@@ -21,7 +21,7 @@
 ## 🗺️ World map
 
 <p align="center">
-  <img src="./assets/journey.svg" width="100%" alt="Journey: Spawn → Data Dungeon (Cognetix internship) → LMS Castle (Bhumi Tech) → AI Tower → Founder's Forge (now)" />
+  <img src="./assets/journey.svg" width="100%" alt="Journey: Spawn → Data Dungeon (Cognetix internship) → LMS Castle (Bhumi Tech) → AI Workshop → Founder's Forge (now)" />
 </p>
 
 ## ⚔️ Quests cleared
